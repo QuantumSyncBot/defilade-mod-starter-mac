@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Folded green map with an amber waypoint flag">
+  <defs>
+    <linearGradient id="bg" x2="0.8" y2="1"><stop stop-color="#224c4b"/><stop offset="1" stop-color="#102828"/></linearGradient>
+  </defs>
+  <rect x="18" y="18" width="476" height="476" rx="102" fill="url(#bg)"/>
+  <g fill="none" stroke="#41645b" stroke-width="3" opacity=".8">
+    <path d="M37 180c78 13 54-91 127-101s105 29 123-42M25 206c103 13 71-91 143-101s110 30 147-77M121 484c0-57 61-70 114-73s59-52 90-63 87 7 162-56M155 491c5-42 61-54 101-57s57-47 85-57 75 4 143-43"/>
+  </g>
+  <path d="m93 233 100-45 116 38 107-44v146l-108 48-116-38-99 43z" fill="#c6e1bb"/>
+  <path d="m193 188 116 38v150l-117-38z" fill="#74a494"/>
+  <path d="m309 226 107-44v146l-108 48z" fill="#9bc7a4"/>
+  <path d="M133 306q18-62 56-46c47 20 57 57 100 19" fill="none" stroke="#214b45" stroke-width="10" stroke-linecap="round" stroke-dasharray="9 16"/>
+  <path d="M290 273V114" fill="none" stroke="#102e2c" stroke-width="18" stroke-linecap="round"/>
+  <path d="M290 271V116" fill="none" stroke="#fae6b6" stroke-width="9" stroke-linecap="round"/>
+  <path d="M295 114q33-22 63-8t53-3l-13 34 12 19q-29 17-57 3t-58 6z" fill="#efb25d"/>
+</svg>

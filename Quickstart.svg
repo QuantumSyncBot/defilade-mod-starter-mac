@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="184" viewBox="0 0 960 184" role="img" aria-labelledby="t d">
+  <title id="t">From Steam and Nexus to your F9 mod menu</title>
+  <desc id="d">Select the Steam demo and the two extracted Nexus folders, install Defilade Mods on your Mac, then open the mod menu with F9.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2=".7"><stop stop-color="#163934"/><stop offset="1" stop-color="#102828"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="958" height="182" rx="19" fill="url(#paper)" stroke="#486259"/>
+  <g fill="none" stroke="#35584d" opacity=".65" stroke-width="1.5">
+    <path d="M673 3c-19 53 73 31 85 74s-44 66-15 104m-50-179c-13 40 77 25 86 71s-41 64-14 109m-48-179c-4 26 74 26 84 70s-35 65-10 107M2 142c28 4 46-17 73-3s13 31 43 40m-115-53c43 3 51-16 80 0s21 37 58 47m-139-65c36 4 68-14 96 4s24 33 67 40"/>
+  </g>
+  <g font-family="-apple-system,system-ui,sans-serif">
+    <g fill="#e1edd6" font-size="18" font-weight="600">
+      <text x="54" y="67">Steam</text><text x="54" y="121">Nexus</text>
+      <text x="469" y="98">Defilade Mods.app</text>
+    </g>
+    <g fill="#adc4b7" font-size="15">
+      <text x="139" y="67">Defilade Demo</text>
+      <text x="139" y="112">DefiladeSE</text><text x="139" y="134">No Ticket Loss</text>
+    </g>
+    <g fill="none" stroke="#82ad96" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M291 62h17q12 0 16 15l4 14m-37 25h17q12 0 16-14l4-11h48m-8-7 8 7-8 7"/>
+      <path d="M655 92h49m-8-7 8 7-8 7"/>
+      <path d="M397 110V70q0-5 5-5h44q5 0 5 5v40Zm-7 2h68l-5 7h-58Z" stroke="#d7e6cb"/>
+    </g>
+    <rect x="746" y="58" width="75" height="58" rx="9" fill="#152522" stroke="#d4ab72" stroke-width="2"/>
+    <rect x="746" y="54" width="75" height="57" rx="9" fill="#ecca91"/>
+    <text x="784" y="91" text-anchor="middle" fill="#243630" font-size="26" font-weight="700">F9</text>
+    <text x="836" y="94" fill="#d5e4ce" font-size="16" font-weight="600">Mod Menu</text>
+  </g>
+</svg>
