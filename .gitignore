@@ -1,0 +1,9 @@
+build/
+dist/
+*.app/
+*.pck
+*.dll
+*.dylib
+*.zip
+*.log
+.DS_Store
